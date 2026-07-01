@@ -1,0 +1,205 @@
+{
+	"name": "Kinetic Text",
+	"slug": "kinetic-text",
+	"version": 2,
+	"description": "Stacked lines where each word is timed independently \u2014 bounce in, rotate, scale, on a choreographed sequence. Pick whether the show plays on load, follows scroll, or loops forever.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"kinetic",
+		"choreography",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/kinetic-text.png",
+	"install": {
+		"package": "@crazygl/hero-kinetic-text"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": false,
+		"resizeTracking": true,
+		"scrollTracking": true,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": false,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"scroll"
+		],
+		"interactivity": "scroll",
+		"scrollEffect": true
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "lines",
+						"label": "Lines (one per line)",
+						"type": "textarea",
+						"default": "MOVE\nTHINGS\nFORWARD"
+					}
+				]
+			},
+			{
+				"label": "Trigger",
+				"fields": [
+					{
+						"id": "trigger",
+						"label": "Animation trigger",
+						"type": "select",
+						"default": "reveal",
+						"options": [
+							{
+								"label": "Loop (replays after hold)",
+								"value": "loop"
+							},
+							{
+								"label": "Load (one-shot entrance)",
+								"value": "load"
+							},
+							{
+								"label": "Reveal (scroll-driven)",
+								"value": "reveal"
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Timing",
+				"fields": [
+					{
+						"id": "perWordMs",
+						"label": "Per-word in (ms)",
+						"type": "slider",
+						"default": 500,
+						"min": 100,
+						"max": 2000,
+						"step": 20,
+						"unit": "ms"
+					},
+					{
+						"id": "stagger",
+						"label": "Stagger (ms)",
+						"type": "slider",
+						"default": 220,
+						"min": 0,
+						"max": 600,
+						"step": 10,
+						"unit": "ms"
+					},
+					{
+						"id": "loopAfter",
+						"label": "Loop hold (s)",
+						"type": "slider",
+						"default": 3,
+						"min": 0.5,
+						"max": 10,
+						"step": 0.5,
+						"unit": "s",
+						"description": "Hold time before the choreography replays. Only used when trigger is Loop."
+					}
+				]
+			},
+			{
+				"label": "Scroll window",
+				"fields": [
+					{
+						"id": "scrollStart",
+						"label": "Start (%)",
+						"type": "slider",
+						"default": 15,
+						"min": 0,
+						"max": 100,
+						"step": 1,
+						"unit": "%",
+						"description": "Scroll progress at which the reveal starts."
+					},
+					{
+						"id": "scrollEnd",
+						"label": "End (%)",
+						"type": "slider",
+						"default": 70,
+						"min": 0,
+						"max": 100,
+						"step": 1,
+						"unit": "%",
+						"description": "Scroll progress at which the reveal completes."
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "textColor",
+						"label": "Text colour",
+						"type": "color",
+						"default": "#ffffff"
+					},
+					{
+						"id": "accentColor",
+						"label": "Accent line",
+						"type": "color",
+						"default": "#ff5c8a"
+					},
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 130,
+						"min": 24,
+						"max": 280,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 900,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}

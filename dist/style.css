@@ -1,0 +1,3 @@
+crazygl-hero[data-crazygl="kinetic-text"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; overflow: hidden; }
+crazygl-hero[data-crazygl="kinetic-text"] .crazygl-kt-wrap { text-align: center; line-height: 0.95; letter-spacing: -0.04em; }
+crazygl-hero[data-crazygl="kinetic-text"] .crazygl-kt-line { will-change: transform, opacity; opacity: 0; transform-origin: 50% 60%; }
